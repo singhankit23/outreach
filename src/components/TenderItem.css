@@ -1,0 +1,41 @@
+/* src/components/TenderItem.css */
+.tender-item {
+  border-left: 4px solid #003366;
+  padding: 15px 20px;
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.tender-item.corrigendum {
+  border-left-color: #cc0000;
+}
+
+.corrigendum-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #cc0000;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.tender-item h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.1rem;
+  color: #003366;
+}
+
+.tender-item.corrigendum h3 {
+  color: #cc0000;
+}
+
+.tender-meta {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #666;
+}
